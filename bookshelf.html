@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bookshelf | Critical Point</title>
+  <meta name="description" content="Books I have read, am reading, and want to read.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Fraunces:opsz,wght,SOFT@144,900,100&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="bookshelf.css">
+</head>
+<body>
+  <header class="mast small">
+    <a class="wordmark" href="index.html">Critical Point</a>
+    <p class="tag"><a href="index.html">All writing</a><a href="bookshelf.html">Bookshelf</a><a href="about.html">About</a></p>
+  </header>
+
+  <header class="reader-head tone-mist">
+    <div class="meta">Reading list</div>
+    <h1>Bookshelf</h1>
+    <p class="dek" id="stats"></p>
+  </header>
+
+  <nav class="bar" aria-label="Filter books">
+    <div id="shelf-filters" role="group" aria-label="Filter by status" style="display:contents"></div>
+    <span class="spacer"></span>
+    <span class="count" id="count" aria-live="polite"></span>
+    <label class="sortlabel">Sort
+      <select id="sort" aria-label="Sort books">
+        <option value="recent">Recently finished</option>
+        <option value="rating">Highest rated</option>
+        <option value="title">Title A–Z</option>
+        <option value="author">Author A–Z</option>
+      </select>
+    </label>
+    <input id="search" type="search" placeholder="Title or author" aria-label="Search books">
+  </nav>
+
+  <main>
+    <section class="shelf" id="shelf" aria-label="Books"></section>
+  </main>
+
+  <footer class="site">
+    <span>Critical Point</span>
+    <span>© <span id="yr"></span></span>
+  </footer>
+
+  <script src="bookshelf.js"></script>
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>

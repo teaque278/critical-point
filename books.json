@@ -1,0 +1,9 @@
+[
+  { "title": "Normal People", "author": "Sally Rooney", "rating": 4, "status": "Read", "finished": "2026-10", "note": "Sample entry: edit or delete me." },
+  { "title": "The Bell Jar", "author": "Sylvia Plath", "rating": 4.5, "status": "Read", "finished": "2026-08", "note": "Sample entry: edit or delete me." },
+  { "title": "Mrs Dalloway", "author": "Virginia Woolf", "rating": 3.5, "status": "Read", "finished": "2026-05", "note": "Sample entry: edit or delete me." },
+  { "title": "The Remains of the Day", "author": "Kazuo Ishiguro", "rating": 5, "status": "Read", "finished": "2026-03", "note": "Sample entry: edit or delete me." },
+  { "title": "Beloved", "author": "Toni Morrison", "status": "Reading", "note": "Sample entry: edit or delete me." },
+  { "title": "Pachinko", "author": "Min Jin Lee", "status": "Want to read" },
+  { "title": "A Room of One's Own", "author": "Virginia Woolf", "status": "Want to read" }
+]

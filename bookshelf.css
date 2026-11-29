@@ -1,0 +1,47 @@
+/* Bookshelf page. Uses the palette and fonts from style.css; nothing in style.css needs to change. */
+.bar select, .sortlabel { font: inherit; font-size: 0.95rem; }
+.sortlabel { font-style: italic; display: inline-flex; align-items: center; gap: 0.4rem; }
+.bar select {
+  font-style: normal; color: var(--ink); background: transparent;
+  border: 2px solid var(--ink); border-radius: 999px; padding: 0.1rem 0.7rem; cursor: pointer;
+}
+.bar select:focus { outline: 3px solid var(--mist); }
+
+.shelf {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: var(--gutter); padding: var(--gutter);
+}
+.book {
+  position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 2.2rem;
+  min-height: 17rem; padding: 1.3rem 1.3rem 1.2rem 1.7rem; border-radius: 6px;
+  box-shadow: inset 0.7rem 0 0 rgba(38, 43, 77, 0.22);       /* the "spine" edge */
+}
+.book.tone-kashmir { background: var(--kashmir); color: var(--paper); }
+.book.tone-cactus  { background: var(--cactus);  color: var(--paper); }
+.book.tone-koi     { background: var(--koi);     color: var(--ink); }
+.book.tone-mist    { background: var(--mist);    color: var(--ink); }
+.book .top { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.6rem; font-size: 0.95rem; font-style: italic; }
+.book .chip {
+  font-style: normal; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase;
+  padding: 0.2rem 0.7rem; border-radius: 999px; background: var(--paper); color: var(--ink); white-space: nowrap;
+}
+.book h2 {
+  margin: 0; font-family: var(--display); font-weight: 900; font-variation-settings: "SOFT" 100, "opsz" 144;
+  font-size: clamp(1.6rem, 2.4vw, 2.1rem); line-height: 1.02; letter-spacing: -0.02em;
+}
+.book .author { margin: 0.5rem 0 0; font-style: italic; font-size: 1.1rem; }
+.book .note { margin: 0.5rem 0 0; font-size: 0.95rem; opacity: 0.85; }
+.book .foot { display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; min-height: 1.4rem; }
+.book a.review { font-size: 0.95rem; font-weight: 500; text-underline-offset: 3px; }
+
+/* stars: grey outlines underneath, solid stars on top, clipped to the rating (so halves work) */
+.stars { position: relative; display: inline-block; font-size: 1.3rem; letter-spacing: 0.08em; line-height: 1; white-space: nowrap; }
+.stars .back { opacity: 0.4; }
+.stars .front { position: absolute; left: 0; top: 0; overflow: hidden; white-space: nowrap; }
+
+.shelf .empty { grid-column: 1 / -1; font-style: italic; font-size: 1.3rem; padding: 2rem 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .book { transition: transform 0.18s ease; }
+  .book:hover { transform: translateY(-4px) rotate(-0.5deg); }
+}
+@media (max-width: 560px) { .bar input { width: 100%; } .bar .spacer { display: none; } }
